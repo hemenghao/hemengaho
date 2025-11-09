@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "market.cex.binance.spot": {
+      "enabled": false,
+      "symbols": ["BTCUSDT", "ETHUSDT"]
+    }
+  },
+  "enabled": []
+}
